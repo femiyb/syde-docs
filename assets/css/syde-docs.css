@@ -1,0 +1,3 @@
+.syde-docs-list{display:grid;gap:1rem}
+.syde-docs-list article{border:1px solid var(--wp--preset--color--contrast-3,#e5e7eb);padding:1rem;border-radius:.75rem}
+.syde-docs-list h3{margin:.2rem 0}
